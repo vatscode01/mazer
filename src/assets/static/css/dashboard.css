@@ -1,0 +1,5 @@
+:root, [data-bs-theme="dark"] { --bs-primary: #0f766e; --bs-primary-rgb: 15, 118, 110; }
+.btn-primary { --bs-btn-bg: #0f766e; --bs-btn-border-color: #0f766e; --bs-btn-hover-bg: #115e59; --bs-btn-hover-border-color: #115e59; --bs-btn-active-bg: #134e4a; }
+.sidebar-wrapper .menu .sidebar-item.active > .sidebar-link { background-color: #0f766e; }
+.kpi i { font-size: 1.75rem; color: var(--bs-primary); }
+.sort { background: none; border: 0; padding: 0; color: inherit; font-weight: inherit; }
