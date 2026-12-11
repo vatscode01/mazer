@@ -1,0 +1,151 @@
+{
+  "kpis": [
+    {
+      "label": "Revenue",
+      "value": 1284500,
+      "format": "currency",
+      "change": 12.4,
+      "icon": "currency-rupee"
+    },
+    {
+      "label": "Orders",
+      "value": 842,
+      "format": "number",
+      "change": 6.1,
+      "icon": "bag-check"
+    },
+    {
+      "label": "Customers",
+      "value": 317,
+      "format": "number",
+      "change": 3.8,
+      "icon": "people"
+    },
+    {
+      "label": "Refund rate",
+      "value": 2.3,
+      "format": "percent",
+      "change": -0.6,
+      "icon": "arrow-counterclockwise",
+      "lowerIsBetter": true
+    }
+  ],
+  "revenue": {
+    "months": [
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov"
+    ],
+    "values": [
+      742000,
+      815000,
+      798000,
+      963000,
+      1142000,
+      1284500
+    ]
+  },
+  "categories": {
+    "labels": [
+      "Electronics",
+      "Apparel",
+      "Home",
+      "Books"
+    ],
+    "values": [
+      46,
+      27,
+      18,
+      9
+    ]
+  },
+  "orders": [
+    {
+      "id": "ORD-1050",
+      "customer": "Aarav Shah",
+      "date": "2026-11-28",
+      "amount": 8850,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1049",
+      "customer": "Diya Nair",
+      "date": "2026-11-26",
+      "amount": 4450,
+      "status": "Pending"
+    },
+    {
+      "id": "ORD-1048",
+      "customer": "Kabir Mehta",
+      "date": "2026-11-24",
+      "amount": 10700,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1047",
+      "customer": "Isha Rao",
+      "date": "2026-11-22",
+      "amount": 17250,
+      "status": "Refunded"
+    },
+    {
+      "id": "ORD-1046",
+      "customer": "Rohan Das",
+      "date": "2026-11-20",
+      "amount": 1800,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1045",
+      "customer": "Meera Iyer",
+      "date": "2026-11-18",
+      "amount": 2450,
+      "status": "Pending"
+    },
+    {
+      "id": "ORD-1044",
+      "customer": "Arjun Sen",
+      "date": "2026-11-16",
+      "amount": 21600,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1043",
+      "customer": "Sara Khan",
+      "date": "2026-11-14",
+      "amount": 14300,
+      "status": "Pending"
+    },
+    {
+      "id": "ORD-1042",
+      "customer": "Vivaan Joshi",
+      "date": "2026-11-12",
+      "amount": 3000,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1041",
+      "customer": "Anika Bose",
+      "date": "2026-11-10",
+      "amount": 9950,
+      "status": "Refunded"
+    },
+    {
+      "id": "ORD-1040",
+      "customer": "Neel Patil",
+      "date": "2026-11-08",
+      "amount": 15500,
+      "status": "Paid"
+    },
+    {
+      "id": "ORD-1039",
+      "customer": "Tara Menon",
+      "date": "2026-11-06",
+      "amount": 2050,
+      "status": "Pending"
+    }
+  ]
+}
