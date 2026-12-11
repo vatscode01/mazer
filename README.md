@@ -4,7 +4,7 @@ A fork of [zuramai/mazer](https://github.com/zuramai/mazer) (MIT) with a data-dr
 
 ## Setup
 ```bash
-npm install
+npx yarn@1.22.22 install   # plain npm install fails on an upstream peer conflict
 npm run dev      # development server
 npm run build    # production output in dist/
 ```
